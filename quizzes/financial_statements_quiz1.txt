@@ -1,0 +1,31 @@
+// File: quiz_questions.txt
+// Format: Aiken for Moodle Import
+
+An investor wants to know if a company was profitable last year. Which financial statement should they look at?
+A. Balance Sheet
+B. Income Statement
+C. Statement of Cash Flows
+ANSWER: B
+
+The Balance Sheet is often described as a "snapshot" because:
+A. It shows performance over a whole year.
+B. It shows the financial position on a single day.
+C. It only includes pictures of the company's assets.
+ANSWER: B
+
+The accounting equation states that a company's Assets are equal to:
+A. Liabilities - Equity
+B. Equity - Liabilities
+C. Liabilities + Equity
+ANSWER: C
+
+A company can report a large profit on its Income Statement but still have a negative cash flow.
+A. True
+B. False
+ANSWER: A
+
+If you wanted to see how much a company spent on new machinery last year, which section of the Statement of Cash Flows would you check?
+A. Operating Activities
+B. Investing Activities
+C. Financing Activities
+ANSWER: B

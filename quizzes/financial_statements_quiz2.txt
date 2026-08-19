@@ -1,0 +1,72 @@
+// File: quiz_bank_fin_statements.txt
+// Format: Aiken for Moodle Import
+// Topic: Financial Statements (Application & Classification)
+
+Which of the following items would be classified as a Current Asset on a company's Balance Sheet?
+A. A factory building
+B. A company car
+C. Inventory of goods for resale
+D. A ten-year government bond
+ANSWER: C
+
+On an Income Statement, what is subtracted from Gross Profit to arrive at Operating Profit?
+A. Cost of Sales
+B. Operating Expenses (like salaries and rent)
+C. Income Taxes
+D. Interest Payments
+ANSWER: B
+
+A company sells an old piece of machinery for cash. In which section of the Statement of Cash Flows would this transaction be reported?
+A. Operating Activities
+B. Investing Activities
+C. Financing Activities
+D. It would not be reported on the Statement of Cash Flows
+ANSWER: B
+
+The payment of a cash dividend to the company's owners would be classified as which type of activity on the Statement of Cash Flows?
+A. Operating Activity
+B. Investing Activity
+C. Financing Activity
+ANSWER: C
+
+A company has Total Assets of €500,000 and Total Liabilities of €300,000. What is the value of its Total Equity?
+A. €800,000
+B. €300,000
+C. €200,000
+D. Cannot be determined
+ANSWER: C
+
+A company has a bank loan that must be fully repaid in 10 months. How should this loan be classified on its Balance Sheet?
+A. As a Non-Current Liability
+B. As a Current Liability
+C. As Equity
+D. As a Non-Current Asset
+ANSWER: B
+
+On the Statement of Cash Flows, depreciation expense is often added back to Net Income in the Operating Activities section. Why is this done?
+A. Because depreciation is a source of cash for the company.
+B. Because depreciation is a non-cash expense that reduced Net Income.
+C. Because depreciation is a financing activity that needs to be reclassified.
+D. To correct an accounting error from the Income Statement.
+ANSWER: B
+
+How does the Net Income (or Profit for the year) from the Income Statement link to the Balance Sheet?
+A. It increases the Cash account directly by the same amount.
+B. It increases the Retained Earnings account within the Equity section.
+C. It is listed as a new Non-Current Asset.
+D. It decreases Total Liabilities.
+ANSWER: B
+
+Which of the following is an example of a Financing Activity on the Statement of Cash Flows?
+A. Paying a supplier for inventory
+B. Selling goods to a customer for cash
+C. Taking out a new five-year bank loan
+D. Purchasing a new computer for the office
+ANSWER: C
+
+A company's reputation and the skill of its management team are extremely valuable. Why are they typically NOT listed as assets on the Balance Sheet?
+A. Because they do not have future economic value.
+B. Because they cannot be measured reliably in monetary terms.
+C. Because they are considered Current Liabilities.
+D. Because they belong to the employees, not the company.
+ANSWER: B

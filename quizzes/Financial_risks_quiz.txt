@@ -1,0 +1,104 @@
+(FR) - A Dutch company agrees to sell products to a US customer for $50,000. The current exchange rate is €1 = $1.10. What is the expected revenue in euros?
+A. €55,000
+B. €45,455
+C. €50,000
+D. €41,322
+ANSWER: B
+
+(FR) -  Which type of foreign exchange exposure affects actual cash flows from international transactions?
+A. Translation exposure
+B. Economic exposure
+C. Transaction exposure
+D. Accounting exposure
+ANSWER: C
+
+(FR) -  Your company sells to Germany in euros and buys materials from Germany in euros. This strategy is called:
+A. Forward contracting
+B. Natural hedging
+C. Currency speculation
+D. Operational hedging
+ANSWER: B
+
+(FR) - A forward contract allows you to:
+A. Speculate on future currency movements
+B. Lock in an exchange rate for a future transaction
+C. Eliminate all business risks
+D. Avoid paying suppliers
+ANSWER: B
+
+(FR) - In international trade, the typical payment cycle is how much longer than domestic trade?
+A. 30 days
+B. 50 days
+C. 78 days
+D. 120 days
+ANSWER: C
+
+(FR) - Which payment method offers the LEAST risk for an exporter?
+A. Open account
+B. Documentary collection
+C. Consignment
+D. Cash in advance
+ANSWER: D
+
+(FR) - A Letter of Credit means that:
+A. The buyer promises to pay eventually
+B. The buyer's bank guarantees payment if conditions are met
+C. The seller must wait 180 days for payment
+D. No documentation is required for payment
+ANSWER: B
+
+(FR) - Economic exposure refers to:
+A. Short-term transaction risks
+B. Accounting translation issues
+C. Long-term competitive disadvantage due to exchange rates
+D. The cost of hedging strategies
+ANSWER: C
+
+(FR) - If the euro strengthens against the dollar, Dutch exporters to the USA will:
+A. Receive more euros for the same dollar amount
+B. Receive fewer euros for the same dollar amount
+C. See no change in their euro revenues
+D. Automatically lose the customer
+ANSWER: B
+
+(FR) - The main difference between a Letter of Credit and Documentary Collection is:
+A. The shipping time
+B. Bank guarantee vs. no bank guarantee
+C. The currencies involved
+D. The products being traded
+ANSWER: B
+
+(FR) - A company with €40,000 monthly costs extending payment terms from 60 to 120 days needs additional working capital of approximately:
+A. €40,000
+B. €80,000
+C. €120,000
+D. €160,000
+ANSWER: B
+
+(FR) - Which strategy is most appropriate for a first-time export deal worth €500,000?
+A. Open account with no hedging
+B. Consignment with natural hedging
+C. Letter of Credit with forward contract
+D. Documentary collection with no insurance
+ANSWER: C
+
+(FR) - Translation exposure is most relevant for:
+A. Small exporters without foreign operations
+B. Companies with foreign subsidiaries
+C. Businesses that only sell domestically
+D. Importers paying in foreign currency
+ANSWER: B
+
+(FR) - If a Dutch company's Polish competitor benefits from currency depreciation, this is an example of:
+A. Transaction exposure
+B. Translation exposure
+C. Economic exposure
+D. Natural hedging
+ANSWER: C
+
+(FR) - The typical cost of a forward contract as a percentage of the transaction value is:
+A. 0.5-1%
+B. 5-10%
+C. 10-15%
+D. 15-20%
+ANSWER: A

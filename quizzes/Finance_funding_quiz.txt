@@ -1,0 +1,69 @@
+FF- What is the primary difference between raising Debt Finance and Equity Finance?
+A. Debt finance is only for long-term projects, while equity is for short-term needs.
+B. Debt finance must be repaid with interest, while equity finance involves giving up ownership of the company.
+C. Only large corporations can use debt finance; only startups can use equity finance.
+D. Debt finance is always cheaper than equity finance.
+ANSWER: B
+
+FF- For a first-time exporter dealing with a new, unknown customer, what is the main problem a Letter of Credit (L/C) solves?
+A. The risk of the customer not paying for the goods after they have been shipped.
+B. The risk of the currency exchange rate changing unfavorably.
+C. The logistical problem of long shipping times.
+D. The high cost of producing the goods for export.
+ANSWER: A
+
+FF- A Dutch SME ships goods to a US client but won't be paid for 90 days. They need cash now to pay salaries. Which tool directly solves this cash flow timing problem?
+A. Letter of Credit
+B. A long-term bank loan
+C. Atradius Insurance
+D. Export Factoring
+ANSWER: D
+
+FF- What is the main role of Atradius Dutch State Business (DSB) in helping an SME secure a bank loan for an export order?
+A. It provides the loan directly to the SME at a low interest rate.
+B. It acts as an insurance company, covering the risk of non-payment by the foreign buyer.
+C. It offers a grant to pay for the interest on the bank loan.
+D. It conducts market research on behalf of the SME.
+ANSWER: B
+
+FF- A small Dutch company wants to visit a potential new market in Brazil to meet customers, but finds the travel and research costs expensive. Which Dutch government support is specifically designed to help with this?
+A. A bank loan from Rabobank.
+B. Atradius export credit insurance.
+C. The DHI subsidy from RVO.
+D. A Letter of Credit.
+ANSWER: C
+
+FF- When an entrepreneur receives money from an Angel Investor, what do they typically give up in return?
+A. A promise to repay the money with interest within five years.
+B. A percentage of ownership (equity) in the company.
+C. A fixed monthly fee for the duration of the investment.
+D. Control over the company's marketing department.
+ANSWER: B
+
+FF- What is the key characteristic of Crowdfunding?
+A. A single, large investment from a government agency.
+B. A long-term loan from a major international bank.
+C. Raising small amounts of money from a large number of people online.
+D. Selling the entire company to a single wealthy investor.
+ANSWER: C
+
+FF- According to the content presented in the lecture, what is typically the very first source of funding an entrepreneur should look to?
+A. A bank loan
+B. Angel Investors
+C. Internal finance (owner's savings or retained profits)
+D. A government grant
+ANSWER: C
+
+FF- Which statement best describes the difference between Export Factoring and Invoice Discounting?
+A. Factoring is for domestic sales, while discounting is for international sales.
+B. With factoring the customer pays a third party (the factor); with discounting the customer pays you directly and it is confidential.
+C. Factoring provides 100% of the invoice value upfront, while discounting only provides 50%.
+D. There is no difference; the terms are used interchangeably.
+ANSWER: B
+
+FF- Why is a bank loan considered a higher risk for the business owner compared to equity finance?
+A. The interest rates on a loan are always higher than the returns an investor expects.
+B. The loan must be repaid on a fixed schedule, regardless of whether the company is profitable or not.
+C. A bank loan requires the owner to give up a percentage of the company.
+D. Equity finance is insured by the government, while loans are not.
+ANSWER: B

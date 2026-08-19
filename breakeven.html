@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Lecture 2: Budgeting &amp; Break-Even Analysis</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      margin: 0;
+      padding: 20px;
+      background: #fdfdfd;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .nav-bar {
+      margin-bottom: 20px;
+    }
+    .nav-bar a {
+      color: #005a9c;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    h1 {
+      font-size: 2.2em;
+      border-bottom: 3px solid #005a9c;
+      padding-bottom: 10px;
+      color: #004a99;
+      margin-top: 10px;
+    }
+    h2 {
+      font-size: 1.6em;
+      color: #005a9c;
+      margin-top: 30px;
+    }
+    h3 {
+      font-size: 1.3em;
+      color: #004a99;
+    }
+    .resource-banner {
+      background: #e6f7ff;
+      border: 1px solid #b3e0ff;
+      border-left: 5px solid #007bff;
+      padding: 15px 20px;
+      border-radius: 6px;
+      margin: 20px 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      align-items: center;
+    }
+    .resource-banner a {
+      color: #005a9c;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .resource-banner a:hover {
+      text-decoration: underline;
+    }
+    .applet-card {
+      background: #f0fdf4;
+      border: 2px solid #86efac;
+      border-radius: 8px;
+      padding: 18px 20px;
+      margin: 20px 0;
+    }
+    .formula-box {
+      background: #ececec;
+      border: 1px dashed #aaa;
+      padding: 12px 18px;
+      border-radius: 6px;
+      font-family: monospace;
+      font-size: 1.05em;
+      margin: 12px 0;
+    }
+    .example-box {
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      padding: 18px;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+    .card {
+      background: #fdf6e2;
+      border: 1px solid #eedc9a;
+      border-left: 5px solid #d97706;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="nav-bar">
+    <a href="index.html">← Back to Course Overview</a>
+  </div>
+
+  <div class="resource-banner">
+    <div>
+      <strong>Lecture Materials &amp; Presentation:</strong>
+      <a href="slides/Lecture%202%20-%20Budgeting%20for%20a%20Marketing%20Plan%20and%20Breakeven.pptx" target="_blank">Download Budgeting &amp; Breakeven Slides (PPTX)</a>
+    </div>
+  </div>
+
+  <div class="applet-card">
+    <h3 style="margin: 0 0 8px 0; color: #15803d;">Interactive Break-Even Applet</h3>
+    <p style="margin-bottom: 12px;">Experiment with variable costs, fixed costs, and selling prices in real time using this interactive tool:</p>
+    <a href="https://jcaballe1.github.io/school-applets/Finance/Breakeven%20applet.html" target="_blank" style="display: inline-block; background: #16a34a; color: white; padding: 8px 16px; border-radius: 6px; text-decoration: none; font-weight: bold;">Launch Break-Even Calculator &rarr;</a>
+  </div>
+
+  <h1>Lecture 2: Budgeting &amp; Break-Even Analysis</h1>
+  <p style="font-size: 1.15em; font-style: italic;">Self-Study Tutorial: Cost-Volume-Profit (CVP) analysis for market expansion.</p>
+
+  <h2>Part 1: The Logic of Breaking Even (Self-Study Tutorial)</h2>
+  <p>The idea of "breaking even" is to find the point where your profit is exactly zero. At this point, the money you've earned from sales exactly covers all your costs (both fixed and variable).</p>
+  <p>Let's think it through step-by-step:</p>
+  <ul>
+    <li>Every time you sell one product, you earn the <strong>Selling Price</strong>.</li>
+    <li>However, to make and sell that <em>one</em> product, you had to spend money on its <strong>Variable Costs</strong> (materials, shipping, commission, etc.).</li>
+    <li>The money left over from that single sale is the amount you can use to start paying off your big pile of <strong>Total Fixed Costs</strong> (the initial marketing investment).</li>
+  </ul>
+  <p>So, the key question is: <strong>"How many products do we need to sell to generate enough 'leftover money' to pay off our entire pile of fixed costs?"</strong></p>
+
+  <hr style="border: 0; border-top: 1px solid #eee; margin: 25px 0;">
+
+  <div class="example-box">
+    <h3>Step-by-Step Example: "Dutch Bike Makers BV" enters Germany</h3>
+    <p>Let's apply this logic to our case company.</p>
+    <ul>
+      <li>The <strong>Total Fixed Costs</strong> for the German marketing plan are <strong>€12,000</strong>.</li>
+      <li>The <strong>Selling Price</strong> of one bike in Germany is <strong>€800</strong>.</li>
+      <li>The <strong>Variable Cost</strong> to produce and deliver one bike is <strong>€600</strong>.</li>
+    </ul>
+
+    <p style="margin-top: 15px;"><strong>1. First, calculate the contribution ("money left over") per bike:</strong></p>
+    <div class="formula-box">Contribution per bike = Selling Price (€800) - Variable Cost per bike (€600) = €200</div>
+    <p><em>This means every single bike sold gives the company €200 that can be used to pay down the initial €12,000 investment.</em></p>
+
+    <p style="margin-top: 15px;"><strong>2. Now, calculate the Break-Even Point:</strong></p>
+    <div class="formula-box">Break-Even Point = Total Fixed Costs (€12,000) / Contribution per bike (€200) = 60 bikes</div>
+    <p><strong>Conclusion:</strong> Dutch Bike Makers BV must sell <strong>60 bikes</strong> in Germany just to cover its initial costs. Any sales after the 60th bike will start generating actual profit.</p>
+  </div>
+
+  <hr style="border: 0; border-top: 1px solid #eee; margin: 25px 0;">
+
+  <div class="card">
+    <h2>Part 2: Your Turn – The Spanish Expansion</h2>
+    <p>Now, apply this logic to a new scenario. The management of "Dutch Bike Makers BV" is also considering expanding to Spain. The financial estimates are different:</p>
+    <ul>
+      <li><strong>Total Fixed Costs</strong> for the Spanish marketing plan = <strong>€18,000</strong></li>
+      <li><strong>Selling Price</strong> per bike in Spain = <strong>€750</strong></li>
+      <li><strong>Variable Cost</strong> per bike for Spain = <strong>€550</strong></li>
+    </ul>
+
+    <h3 style="margin-top: 20px;">Your Tasks:</h3>
+    <ol type="A" style="padding-left: 20px; line-height: 1.8;">
+      <li><strong>Calculate the "Money Left Over" (Contribution Margin):</strong><br>How much money is left over from each bike sold in Spain? Show your calculation.</li>
+      <li><strong>Calculate the Break-Even Point:</strong><br>How many bikes must the company sell in Spain to break even? Show your calculation.</li>
+      <li><strong>Analysis and Advice (The Most Important Part!):</strong><br>The marketing department has done some research and believes they can realistically sell <strong>80 bikes</strong> in Spain in the first year.<br>Based on your break-even calculation, would you advise the company to proceed with the Spanish expansion? Explain your reasoning in 2-3 sentences.</li>
+    </ol>
+  </div>
+
+  <hr style="border: 0; border-top: 1px solid #eee; margin: 25px 0;">
+  <h3>Further Reading:</h3>
+  <p>For a more detailed explanation of these concepts, please refer to your textbook, <strong>Chapter 9: Cost-volume-profit analysis</strong>.</p>
+</div>
+</body>
+</html>

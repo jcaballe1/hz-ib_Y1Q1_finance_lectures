@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Finance for Internationalization - Course Portal</title>
+  <style>
+    :root {
+      --primary: #004a99;
+      --primary-light: #e6f2ff;
+      --secondary: #007bff;
+      --text: #2d3748;
+      --bg: #f7fafc;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+      --accent: #2e7d32;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 30px 15px;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, #004a99 0%, #007bff 100%);
+      color: white;
+      padding: 35px 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0,74,153,0.15);
+      margin-bottom: 35px;
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 8px; }
+    header p { font-size: 1.15rem; opacity: 0.9; }
+    .course-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    .lecture-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .lecture-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .badge {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 20px;
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+    .card-title {
+      font-size: 1.4rem;
+      color: var(--primary);
+      font-weight: 700;
+    }
+    .description {
+      color: #4a5568;
+      font-size: 1rem;
+      margin-bottom: 18px;
+    }
+    .resources-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+    }
+    .btn-primary:hover { background: #003366; }
+    .btn-outline {
+      background: #f8fafc;
+      color: #3182ce;
+      border: 1px solid #cbd5e0;
+    }
+    .btn-outline:hover { background: #edf2f7; }
+    .btn-tool {
+      background: #f0fdf4;
+      color: var(--accent);
+      border: 1px solid #bbf7d0;
+    }
+    .btn-tool:hover { background: #dcfce7; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Finance for Internationalization</h1>
+      <p>Introductory Business Finance — Course Modules &amp; Materials</p>
+    </header>
+
+    <div class="course-grid">
+      <!-- Lecture 0 -->
+      <div class="lecture-card">
+        <div class="card-header">
+          <span class="badge">Foundations</span>
+          <span style="color:#718096; font-size:0.9rem;">Self-Paced Prep</span>
+        </div>
+        <h2 class="card-title">Lecture 0: The Language of Business Finance</h2>
+        <p class="description">Core foundations of financial statements: The Balance Sheet, Income Statement, and Statement of Cash Flows.</p>
+        <div class="resources-row">
+          <a class="btn btn-primary" href="module_0.html">HZ Learn HTML</a>
+          <a class="btn btn-outline" href="quizzes/financial_statements_quiz1.txt" target="_blank">Quiz Questions 1 (TXT)</a>
+          <a class="btn btn-outline" href="quizzes/financial_statements_quiz2.txt" target="_blank">Quiz Questions 2 (TXT)</a>
+        </div>
+      </div>
+
+      <!-- Lecture 1 -->
+      <div class="lecture-card">
+        <div class="card-header">
+          <span class="badge">Lecture 1</span>
+          <span style="color:#718096; font-size:0.9rem;">Week 1</span>
+        </div>
+        <h2 class="card-title">Lecture 1: Financial Statements &amp; Ratio Analysis</h2>
+        <p class="description">Assessing company health and liquidity using real-world annual reports (Ahold Delhaize vs. Just Eat Takeaway).</p>
+        <div class="resources-row">
+          <a class="btn btn-primary" href="financial_statements.html">HZ Learn HTML</a>
+          <a class="btn btn-outline" href="slides/Lecture%201%20-%20Financial%20Statements%20and%20Ratios.pdf" target="_blank">Lecture 1 Slides (PDF)</a>
+          <a class="btn btn-outline" href="slides/Lecture%201%20-%20Financial%20Statements%20and%20Ratios.pptx" target="_blank">Lecture 1 Slides (PPTX)</a>
+        </div>
+      </div>
+
+      <!-- Lecture 2 -->
+      <div class="lecture-card">
+        <div class="card-header">
+          <span class="badge">Lecture 2</span>
+          <span style="color:#718096; font-size:0.9rem;">Week 2</span>
+        </div>
+        <h2 class="card-title">Lecture 2: Budgeting &amp; Break-Even Analysis</h2>
+        <p class="description">Cost-volume-profit analysis, contribution margins, and international expansion budgeting for uncertain futures.</p>
+        <div class="resources-row">
+          <a class="btn btn-primary" href="breakeven.html">HZ Learn HTML</a>
+          <a class="btn btn-tool" href="https://jcaballe1.github.io/school-applets/Finance/Breakeven%20applet.html" target="_blank">Interactive Break-Even Applet</a>
+          <a class="btn btn-outline" href="slides/Lecture%202%20-%20Budgeting%20for%20a%20Marketing%20Plan%20and%20Breakeven.pptx" target="_blank">Lecture 2 Slides (PPTX)</a>
+        </div>
+      </div>
+
+      <!-- Lecture 3 -->
+      <div class="lecture-card">
+        <div class="card-header">
+          <span class="badge">Lecture 3</span>
+          <span style="color:#718096; font-size:0.9rem;">Week 3</span>
+        </div>
+        <h2 class="card-title">Lecture 3: International Trading &amp; Financial Risks</h2>
+        <p class="description">Managing foreign exchange risk, transaction exposure, and international working capital cycles.</p>
+        <div class="resources-row">
+          <a class="btn btn-outline" href="slides/Lecture%203%20-%20International%20Trading%20Financial%20Risks.pptx" target="_blank">Lecture 3 Slides (PPTX)</a>
+          <a class="btn btn-outline" href="assignments/Lecture%203%20-%20In-class%20assignment%20Financial%20Risks.pdf" target="_blank">In-Class Assignment (PDF)</a>
+          <a class="btn btn-outline" href="quizzes/Financial_risks_quiz.txt" target="_blank">Financial Risks Quiz (TXT)</a>
+        </div>
+      </div>
+
+      <!-- Lecture 4 -->
+      <div class="lecture-card">
+        <div class="card-header">
+          <span class="badge">Lecture 4</span>
+          <span style="color:#718096; font-size:0.9rem;">Week 4</span>
+        </div>
+        <h2 class="card-title">Lecture 4: Funding Alternatives &amp; Investment Decisions</h2>
+        <p class="description">SME funding mix, trade finance (Letters of Credit, Factoring), Payback Period, and NPV analysis.</p>
+        <div class="resources-row">
+          <a class="btn btn-outline" href="slides/Lecture%204%20-%20Funding%20Alternatives.pptx" target="_blank">Lecture 4 Slides (PPTX)</a>
+          <a class="btn btn-outline" href="quizzes/Finance_funding_quiz.txt" target="_blank">Funding Quiz (TXT)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
