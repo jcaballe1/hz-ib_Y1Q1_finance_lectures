@@ -14,6 +14,80 @@
     details { margin: 10px 0; padding: 10px; background: #f9f9f9; border-radius: 5px; cursor: pointer; }
     summary { font-weight: bold; color: #004a99; }
     .ans { color: #2e7d32; font-weight: bold; margin-top: 5px; }
+
+    /* Video UX & Responsive Grid */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .video-card {
+      background: #ffffff;
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+      text-align: left;
+    }
+    .video-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .video-card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #004a99;
+      margin: 0;
+    }
+    .video-badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #005a9c;
+      background: #e6f7ff;
+      border: 1px solid #b3e0ff;
+      padding: 2px 8px;
+      border-radius: 12px;
+      white-space: nowrap;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #111;
+      border-radius: 6px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .video-card-footer {
+      margin-top: auto;
+      padding-top: 6px;
+      font-size: 0.85rem;
+    }
+    .video-card-footer a {
+      color: #005a9c;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .video-card-footer a:hover {
+      text-decoration: underline;
+    }
+    .welcome-video-container {
+      max-width: 640px;
+      margin: 15px auto;
+    }
   </style>
 </head>
 <body>
@@ -30,107 +104,170 @@
 <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; line-height: 1.6; color: #333; margin: 0; padding: 0;">
   <div style="max-width: 900px; margin: 20px auto; padding: 25px; border-radius: 8px;">
     <h1 style="font-size: 2.2em; border-bottom: 3px solid #005a9c; padding-bottom: 10px; color: #004a99; font-weight: bold;">Module 0: The Language of Business Finance</h1>
-    <p style="font-size: 1.2em; font-style: italic;">Your foundational guide to understanding financial statements.</p>
+    <p style="font-size: 1.15em; color: #555;">An introduction to reading, navigating, and interpreting the primary financial statements.</p>
     <!-- =========== 1. WELCOME & BIG PICTURE =========== -->
     <h2 style="font-size: 1.8em; border-bottom: 1px solid #eee; padding-bottom: 8px; margin-top: 40px; color: #004a99; font-weight: bold;">1. Welcome &amp; The Big Picture</h2>
     <div style="padding: 20px; margin: 25px 0; border-radius: 8px; background-color: #e6f7ff; border: 1px solid #b3e0ff; border-left: 5px solid #007bff;">
-      <h3 style="font-size: 1.4em; color: #005a9c;">Instructor's Welcome</h3>
-      <p style="font-size: 1.3em; padding: 15px; background: #444; border-radius: 5px; text-align: center;"><iframe title="YouTube video player" src="https://www.youtube.com/embed/Y-YKhNAfG14" width="560" height="315" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen"></iframe></p>
+      <h3 style="font-size: 1.4em; color: #005a9c; margin-top: 0;">Instructor's Welcome</h3>
+      <div class="welcome-video-container">
+        <div class="video-wrapper">
+          <iframe title="YouTube video player" src="https://www.youtube.com/embed/Y-YKhNAfG14" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen"></iframe>
+        </div>
+      </div>
       <hr style="border: 0; border-top: 1px dashed #b3e0ff; margin: 15px 0;">
     </div>
     <div style="max-width: 800px; margin: 0 auto;"> </div>
     <h3>Learning Objectives</h3>
-    <p>After completing this module, you will be able to:</p>
+    <p>By the end of this introductory module, you will be able to:</p>
     <ul>
-      <li>Identify the purpose of the three main financial statements.</li>
-      <li>Define the key components of each statement (e.g., Assets, Revenue, Operating Cash Flow).</li>
-      <li>Explain the fundamental difference between profit (on the Income Statement) and cash (on the Statement of Cash Flows).</li>
+      <li>Identify the purpose of each primary financial statement.</li>
+      <li>Define core terms across the statements (such as Assets, Revenue, and Operating Cash Flow).</li>
+      <li>Distinguish clearly between accounting profit (Income Statement) and actual cash movement (Cash Flow Statement).</li>
     </ul>
     <!-- =========== 2. CORE CONCEPTS =========== -->
-    <h2>2. Core Concepts: Deconstructing the Statements</h2>
-    <p>Complete the following steps to get the core knowledge you need. The videos provide the main explanation, and the text summary below (based on our textbook) provides a reference guide to the key vocabulary.</p>
-    <div style="padding: 15px; background: #222; color: white; border-radius: 8px; text-align: center;">
-      <h3 style="color: white; margin-top: 5px;">Required Viewing: Accounting Stuff</h3>
-      <p style="color: white; font-size: 1.1em;">Please watch the following videos from the 'Accounting Stuff' YouTube channel. They provide a clear, visual explanation of the concepts you are required to know.</p>
-      <!-- Embed selected videos here --><!-- Intro to financial statements-->
-      <p style="font-size: 1.3em; padding: 15px; background: #444; border-radius: 5px;"><iframe title="YouTube video player" src="https://www.youtube.com/embed/Fi1wkUczuyk?si=eFpK0Nl7Ox1Nf5t-" width="560" height="315" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen"></iframe></p>
-      <!-- The Income Statement-->
-      <p style="font-size: 1.3em; padding: 15px; background: #444; border-radius: 5px;"><iframe title="YouTube video player" src="https://www.youtube.com/embed/hrSUq4wcd0g?si=VjKubnzQPWXbp8yL" width="560" height="315" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen"></iframe></p>
-      <!-- The Balance Sheet-->
-      <p style="font-size: 1.3em; padding: 15px; background: #444; border-radius: 5px;"><iframe title="YouTube video player" src="https://www.youtube.com/embed/YZyBSU6YdmM?si=8UUkTJKBegunJ2Fj" width="560" height="315" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen"></iframe></p>
-      <!-- The Cash Flow statement-->
-      <p style="font-size: 1.3em; padding: 15px; background: #444; border-radius: 5px;"><iframe title="YouTube video player" src="https://www.youtube.com/embed/DiVPAjgmnj0?si=Zz9sV7R7ASnH24hv" width="560" height="315" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen"></iframe></p>
+    <h2>2. Core Concepts: The Three Financial Statements</h2>
+    <p>Start by watching the four short overview videos below. Then, use the vocabulary guide underneath as a reference alongside your course textbook.</p>
+    
+    <div style="padding: 20px; background: #f8fafc; border: 1px solid #d0d7de; border-radius: 8px; margin: 20px 0;">
+      <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px;">
+        <h3 style="color: #004a99; margin: 0;">Recommended Video Tutorials</h3>
+        <span style="font-size: 0.9em; color: #555;">Source: <em>Accounting Stuff</em> (~5–8 mins each)</span>
+      </div>
+      <p style="color: #444; font-size: 1.05em; margin: 10px 0 15px 0;">These visual walkthroughs provide an intuitive primer before we explore the formal statements in class:</p>
+      
+      <div class="video-grid">
+        <!-- Video 1: Intro -->
+        <div class="video-card">
+          <div class="video-card-header">
+            <span class="video-card-title">1. Financial Statements Overview</span>
+            <span class="video-badge">Introduction</span>
+          </div>
+          <div class="video-wrapper">
+            <iframe title="Intro to Financial Statements" src="https://www.youtube.com/embed/Fi1wkUczuyk?si=eFpK0Nl7Ox1Nf5t-" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen"></iframe>
+          </div>
+          <div class="video-card-footer">
+            <span style="color: #666;">How the three main statements connect to one another.</span>
+          </div>
+        </div>
+
+        <!-- Video 2: Income Statement -->
+        <div class="video-card">
+          <div class="video-card-header">
+            <span class="video-card-title">2. The Income Statement</span>
+            <span class="video-badge">P&amp;L</span>
+          </div>
+          <div class="video-wrapper">
+            <iframe title="The Income Statement" src="https://www.youtube.com/embed/hrSUq4wcd0g?si=VjKubnzQPWXbp8yL" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen"></iframe>
+          </div>
+          <div class="video-card-footer">
+            <a href="#section-2a">Review Income Statement terms ↓</a>
+          </div>
+        </div>
+
+        <!-- Video 3: Balance Sheet -->
+        <div class="video-card">
+          <div class="video-card-header">
+            <span class="video-card-title">3. The Balance Sheet</span>
+            <span class="video-badge">Financial Position</span>
+          </div>
+          <div class="video-wrapper">
+            <iframe title="The Balance Sheet" src="https://www.youtube.com/embed/YZyBSU6YdmM?si=8UUkTJKBegunJ2Fj" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen"></iframe>
+          </div>
+          <div class="video-card-footer">
+            <a href="#section-2b">Review Balance Sheet terms ↓</a>
+          </div>
+        </div>
+
+        <!-- Video 4: Cash Flow Statement -->
+        <div class="video-card">
+          <div class="video-card-header">
+            <span class="video-card-title">4. Statement of Cash Flows</span>
+            <span class="video-badge">Cash Flow</span>
+          </div>
+          <div class="video-wrapper">
+            <iframe title="The Cash Flow Statement" src="https://www.youtube.com/embed/DiVPAjgmnj0?si=Zz9sV7R7ASnH24hv" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen"></iframe>
+          </div>
+          <div class="video-card-footer">
+            <a href="#section-2c">Review Cash Flow terms ↓</a>
+          </div>
+        </div>
+      </div>
     </div>
+
     <div style="padding: 20px; margin: 25px 0; border-radius: 8px; border: 1px solid #ddd; background-color: #f9f9f9;">
-      <h3 style="font-size: 1.4em; color: #005a9c;">Key Vocabulary &amp; Textbook Guide</h3>
-      <p style="font-size: 1.1em; color: #444;">The videos give you the main concepts. This section provides a summary of the essential vocabulary, which you should cross-reference with your textbook.</p>
-      <h3 style="margin-top: 25px;">A. The Income Statement (aka P&L report)</h3>
+      <h3 style="font-size: 1.4em; color: #005a9c; margin-top: 0;">Key Vocabulary &amp; Textbook Reading</h3>
+      <p style="font-size: 1.05em; color: #444;">Keep these definitions handy as you work through the assigned textbook chapters.</p>
+      
+      <h3 id="section-2a" style="margin-top: 25px; scroll-margin-top: 20px;">A. The Income Statement (Profit &amp; Loss / P&amp;L)</h3>
+      <p><strong>Primary Purpose:</strong> Shows how much wealth (profit or loss) the business generated over a specific period, such as a quarter or financial year.</p>
+      <div style="background-color: #ececec; padding: 12px 15px; border-radius: 5px; font-family: 'Courier New', Courier, monospace; font-size: 1.15em; font-weight: bold; text-align: center; border: 1px dashed #aaa; margin: 12px 0;">
+        Profit = Revenues &minus; Expenses
+      </div>
       <ul>
-        <li><strong>Core Question it Answers:</strong> How much wealth (profit or loss) did the business generate over a period of time (e.g., one year)?</li>
-        <li><strong>Fundamental Equation:</strong>
-          <div style="background-color: #ececec; padding: 15px; border-radius: 5px; font-family: 'Courier New', Courier, monospace; font-size: 1.2em; font-weight: bold; text-align: center; border: 1px dashed #aaa;">Profit = Revenues - Expenses</div>
-        </li>
-        <li><strong>Key Vocabulary:</strong>
-          <ul>
-            <li><strong style="color: #004a99; font-weight: bold;">Revenue:</strong> The money generated from selling goods or providing services. This is the "top line." (Ref: Chapter 3, p. 83)</li>
-            <li><strong class="keyword">Expenses:</strong> The costs incurred to generate that revenue (e.g., salaries, rent, advertising). (Ref: Chapter 3, p. 84)</li>
-            <li><strong class="keyword">Gross Profit:</strong> The profit left after subtracting the direct cost of the goods sold (Cost of Sales) from Revenue. (Ref: Chapter 3, p. 86)</li>
-            <li><strong class="keyword">Operating Profit:</strong> The profit from the normal, day-to-day business operations. This is a key measure of performance. (Ref: Chapter 3, p. 86)</li>
-          </ul>
-        </li>
+        <li><strong style="color: #004a99;">Revenue:</strong> Inflows generated from delivering goods or performing services (often referred to as the "top line"). <em>(Ref: Chapter 3, p. 83)</em></li>
+        <li><strong>Expenses:</strong> Outflows and costs incurred to generate that revenue, such as staff wages, rent, and marketing. <em>(Ref: Chapter 3, p. 84)</em></li>
+        <li><strong>Gross Profit:</strong> Revenue remaining after deducting direct production/acquisition costs (Cost of Sales). <em>(Ref: Chapter 3, p. 86)</em></li>
+        <li><strong>Operating Profit:</strong> Earnings generated strictly from normal, day-to-day operations before interest and tax. <em>(Ref: Chapter 3, p. 86)</em></li>
       </ul>
+      
       <hr style="margin: 30px 0; border: 0; border-top: 1px dashed #ccc;">
-      <h3 style="margin-top: 25px;">B. The Balance Sheet (aka Financial Position)</h3>
+      
+      <h3 id="section-2b" style="margin-top: 25px; scroll-margin-top: 20px;">B. The Balance Sheet (Statement of Financial Position)</h3>
+      <p><strong>Primary Purpose:</strong> Presents the company's financial position—everything it owns and owes—at one specific moment in time (e.g., as of 31 December).</p>
+      <div style="background-color: #ececec; padding: 12px 15px; border-radius: 5px; font-family: 'Courier New', Courier, monospace; font-size: 1.15em; font-weight: bold; text-align: center; border: 1px dashed #aaa; margin: 12px 0;">
+        Assets = Liabilities + Equity
+      </div>
       <ul>
-        <li><strong>Core Question it Answers:</strong> What is the company's financial position—what does it own and what does it owe—at a single point in time? (e.g., "as at 31 December 2023").</li>
-        <li><strong>Fundamental Equation:</strong>
-          <div style="background-color: #ececec; padding: 15px; border-radius: 5px; font-family: 'Courier New', Courier, monospace; font-size: 1.2em; font-weight: bold; text-align: center; border: 1px dashed #aaa;">Assets = Liabilities + Equity</div>
-        </li>
-        <li><strong>Key Vocabulary:</strong>
+        <li><strong>Assets:</strong> Economic resources owned or controlled by the business that offer future economic benefit.
           <ul>
-            <li><strong class="keyword">Assets:</strong> Resources controlled by the business that have future value. Can be <strong>Non-Current</strong> (long-term, like buildings or machinery) or <strong>Current</strong> (short-term, like Inventory or Cash). (Ref: Chapter 2, pp. 46, 56)</li>
-            <li><strong class="keyword">Liabilities:</strong> What the company owes to others (outsiders/lenders). Can be <strong>Non-Current</strong> (long-term loans) or <strong>Current</strong> (short-term debts, like money owed to suppliers). (Ref: Chapter 2, pp. 50, 58)</li>
-            <li><strong class="keyword">Equity:</strong> The value of the owner's claim on the business. This is the owner's investment plus all the profits kept in the business over time. (Ref: Chapter 2, p. 50)</li>
+            <li><em>Non-Current Assets:</em> Long-term tangible and intangible resources (e.g., premises, machinery, patents). <em>(Ref: Chapter 2, p. 46)</em></li>
+            <li><em>Current Assets:</em> Short-term holdings expected to convert into cash within 12 months (e.g., inventory, trade receivables, cash). <em>(Ref: Chapter 2, p. 56)</em></li>
           </ul>
         </li>
+        <li><strong>Liabilities:</strong> Obligations owed to third parties and lenders.
+          <ul>
+            <li><em>Non-Current Liabilities:</em> Long-term borrowing due beyond one year (e.g., bank loans, bonds). <em>(Ref: Chapter 2, p. 50)</em></li>
+            <li><em>Current Liabilities:</em> Short-term obligations due within one year (e.g., trade payables, overdrafts). <em>(Ref: Chapter 2, p. 58)</em></li>
+          </ul>
+        </li>
+        <li><strong>Equity:</strong> The net residual interest belonging to the business owners (share capital plus retained profits accumulated over time). <em>(Ref: Chapter 2, p. 50)</em></li>
       </ul>
+      
       <hr style="margin: 30px 0; border: 0; border-top: 1px dashed #ccc;">
-      <h3 style="margin-top: 25px;">C. The Statement of Cash Flows</h3>
+      
+      <h3 id="section-2c" style="margin-top: 25px; scroll-margin-top: 20px;">C. The Statement of Cash Flows</h3>
+      <p><strong>Primary Purpose:</strong> Reconciles the opening and closing cash balances over the period, showing precisely where cash was collected and where it was spent.</p>
+      <p>Cash flows are categorized into three distinct activities: <em>(Ref: Chapter 6)</em></p>
       <ul>
-        <li><strong>Core Question it Answers:</strong> Where did the company's cash come from and where did it go? This statement explains the change in the company's bank balance from the start of the year to the end.</li>
-        <li><strong>Key Structure:</strong> It separates all cash movements into three categories: <ul>
-            <li><strong class="keyword">Operating Activities:</strong> Cash from the main, everyday business (e.g., cash received from customers, cash paid to suppliers).</li>
-            <li><strong class="keyword">Investing Activities:</strong> Cash spent on (or received from) long-term assets (e.g., buying a new factory or selling an old van).</li>
-            <li><strong class="keyword">Financing Activities:</strong> Cash from getting or repaying the company's funding (e.g., taking out a new bank loan, paying dividends to owners).</li>
-          </ul>
-        </li>
-        <li><strong>Book Reference:</strong> Chapter 6. </li>
+        <li><strong>Operating Activities:</strong> Cash flows from core trading operations (cash collected from customers less payments to suppliers and staff).</li>
+        <li><strong>Investing Activities:</strong> Capital expenditures and disposals involving long-term physical or financial assets (e.g., purchasing new equipment).</li>
+        <li><strong>Financing Activities:</strong> Cash movements relating to equity and debt funding (e.g., issuing shares, drawing or repaying loan capital, distributing dividends).</li>
       </ul>
     </div>
     <!-- =========== 3. THEORY TO PRACTICE =========== -->
-    <h2>3. From Theory to Practice:</h2>
+    <h2>3. Practical Application: Finding Real-World Data</h2>
     <div style="padding: 20px; margin: 25px 0; border-radius: 8px; background-color: #fff9e6; border: 1px solid #ffecb3; border-left: 5px solid #ffc107;">
-      <h3 style="font-size: 1.4em; color: #005a9c;">Your Task: Find the Data</h3>
-      <p>Let's make this real. Your task is to act like a business analyst and find the financial statements for a company you know: <strong>Heineken N.V.</strong>.</p>
+      <h3 style="font-size: 1.4em; color: #005a9c; margin-top: 0;">Case Activity: Heineken N.V.</h3>
+      <p>Now that you know the structure of each statement, let's look at an actual set of published accounts. For this exercise, you will examine the annual report of <strong>Heineken N.V.</strong>:</p>
       <ol>
-        <li>Go to the Heineken corporate website (<a href="https://www.theheinekencompany.com/">www.theheinekencompany.com</a>).</li>
-        <li>Find the "Investors" or "Investor Relations" link (often at the top or bottom of the page).</li>
-        <li>Look for their latest "Annual and Sustainability Report" (usually a PDF).</li>
-        <li>Open the report and find the "Consolidated Financial Statements" (this is usually deep in the report, after all the marketing and strategy sections).</li>
+        <li>Visit the Heineken corporate website (<a href="https://www.theheinekencompany.com/" target="_blank">theheinekencompany.com</a>).</li>
+        <li>Navigate to the <strong>Investors</strong> section.</li>
+        <li>Download their most recent <strong>Annual and Sustainability Report (PDF)</strong>.</li>
+        <li>Scroll to the <strong>Consolidated Financial Statements</strong> section in the report.</li>
       </ol>
-      <p><strong>Your task:</strong> Look through the statements and find the following figures for their most recent full financial year:</p>
+      <p><strong>Questions to answer from the report:</strong></p>
       <ul>
-        <li>On the <strong>Consolidated Income Statement</strong>, what was the total <strong>Revenue</strong> (often listed as "Sales" or "Net sales")?</li>
-        <li>On the <strong>Consolidated Balance Sheet</strong>, what was the value of <strong>Total Assets</strong>?</li>
-        <li>On the <strong>Consolidated Statement of Cash Flows</strong>, was the "Cash flow from operating activities" a positive or negative number?</li>
+        <li>From the <strong>Consolidated Income Statement</strong>: What was the total reported <strong>Revenue</strong> (or Net Revenue / Sales)?</li>
+        <li>From the <strong>Consolidated Balance Sheet</strong>: What was the total value of <strong>Total Assets</strong> at year-end?</li>
+        <li>From the <strong>Consolidated Statement of Cash Flows</strong>: Was the <strong>Net cash flow from operating activities</strong> positive or negative?</li>
       </ul>
-      <p style="font-style: italic;">The goal is not to understand every line, but to know that these documents exist, where to find them, and how to locate key numbers.</p>
+      <p style="font-style: italic; color: #666; margin-bottom: 0;">Note: You do not need to memorize every footnote or line item—the aim is simply to build confidence finding and reading published financial statements.</p>
     </div>
     <!-- =========== 4. CHECK YOUR FOUNDATION =========== -->
-    <h2>4. Check Your Foundation &amp; Module Conclusion</h2>
+    <h2>4. Knowledge Check &amp; Self-Assessment</h2>
     <div style="padding: 20px; margin: 25px 0; border-radius: 8px; background-color: #e8f5e9; border: 1px solid #c8e6c9; border-left: 5px solid #4CAF50;">
-      <h3 style="font-size: 1.4em; color: #005a9c;">Self-Check Quiz</h3>
-      <p>Test your knowledge with these foundational questions before moving to Lecture 1. Click each question to reveal the answer:</p>
+      <h3 style="font-size: 1.4em; color: #005a9c; margin-top: 0;">Self-Check Questions</h3>
+      <p>Use these quick review questions to test your comprehension before moving on to Lecture 1. Select each question to see the solution:</p>
 
       <div class="quiz-box">
         <details>

@@ -26,6 +26,9 @@
       text-decoration: none;
       font-weight: bold;
     }
+    .nav-bar a:hover {
+      text-decoration: underline;
+    }
     h1 {
       font-size: 2.2em;
       border-bottom: 3px solid #005a9c;
@@ -34,141 +37,276 @@
       margin-top: 10px;
     }
     h2 {
-      font-size: 1.6em;
+      font-size: 1.5em;
       color: #005a9c;
-      margin-top: 30px;
+      margin-top: 32px;
+      margin-bottom: 12px;
     }
     h3 {
-      font-size: 1.3em;
+      font-size: 1.2em;
       color: #004a99;
+      margin-top: 0;
     }
     .resource-banner {
-      background: #e6f7ff;
-      border: 1px solid #b3e0ff;
-      border-left: 5px solid #007bff;
-      padding: 15px 20px;
+      background: #f0f4f8;
+      border: 1px solid #d0d7de;
+      border-left: 5px solid #005a9c;
+      padding: 14px 18px;
       border-radius: 6px;
       margin: 20px 0;
       display: flex;
       flex-wrap: wrap;
       gap: 15px;
       align-items: center;
+      justify-content: space-between;
     }
     .resource-banner a {
       color: #005a9c;
-      font-weight: bold;
+      font-weight: 600;
       text-decoration: none;
     }
     .resource-banner a:hover {
       text-decoration: underline;
     }
+    .meta-tag {
+      font-size: 0.85rem;
+      color: #555;
+      background: #e1e8ed;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
     .applet-card {
       background: #f0fdf4;
-      border: 2px solid #86efac;
+      border: 1px solid #bbf7d0;
+      border-left: 5px solid #16a34a;
       border-radius: 8px;
-      padding: 18px 20px;
+      padding: 16px 20px;
       margin: 20px 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
     }
-    .formula-box {
-      background: #ececec;
-      border: 1px dashed #aaa;
-      padding: 12px 18px;
-      border-radius: 6px;
-      font-family: monospace;
+    .applet-card-content h4 {
+      margin: 0 0 4px 0;
+      color: #166534;
       font-size: 1.05em;
-      margin: 12px 0;
     }
-    .example-box {
-      background: #f9f9f9;
-      border: 1px solid #ddd;
-      padding: 18px;
+    .applet-card-content p {
+      margin: 0;
+      color: #374151;
+      font-size: 0.95em;
+    }
+    .applet-btn {
+      background: #16a34a;
+      color: #ffffff;
+      padding: 8px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9em;
+      white-space: nowrap;
+    }
+    .applet-btn:hover {
+      background: #15803d;
+    }
+    .concept-card {
+      background: #ffffff;
+      border: 1px solid #d0d7de;
       border-radius: 8px;
-      margin: 20px 0;
+      padding: 20px;
+      margin: 18px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
     }
-    .card {
-      background: #fdf6e2;
-      border: 1px solid #eedc9a;
+    .exercise-card {
+      background: #fffdf5;
+      border: 1px solid #fde68a;
       border-left: 5px solid #d97706;
       border-radius: 8px;
       padding: 20px;
       margin: 20px 0;
+    }
+    .param-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin: 14px 0;
+    }
+    .param-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 10px 14px;
+      border-radius: 6px;
+    }
+    .param-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #64748b;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+    .param-value {
+      font-size: 1.15em;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .formula-card {
+      background: #f8fafc;
+      border: 1px solid #d0d7de;
+      border-left: 4px solid #005a9c;
+      padding: 12px 16px;
+      border-radius: 6px;
+      margin: 12px 0;
+    }
+    .formula-title {
+      font-weight: 700;
+      font-size: 0.95em;
+      color: #004a99;
+      margin-bottom: 4px;
+    }
+    .formula-expression {
+      font-family: 'Courier New', Courier, monospace;
+      font-weight: bold;
+      color: #1e293b;
+      font-size: 1em;
+      background: #ececec;
+      padding: 6px 10px;
+      border-radius: 4px;
+      display: inline-block;
+      margin: 4px 0;
+    }
+    .task-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #ffffff;
+      background: #d97706;
+      padding: 3px 9px;
+      border-radius: 4px;
+      margin-bottom: 8px;
     }
   </style>
 </head>
 <body>
 <div class="container">
   <div class="nav-bar">
-    <a href="index.html">← Back to Course Overview</a>
+    <a href="index.html">&larr; Back to Course Overview</a>
   </div>
 
   <div class="resource-banner">
     <div>
-      <strong>Lecture Materials &amp; Presentation:</strong>
-      <a href="slides/Lecture%202%20-%20Budgeting%20for%20a%20Marketing%20Plan%20and%20Breakeven.pptx" target="_blank">Download Budgeting &amp; Breakeven Slides (PPTX)</a>
+      <strong>Lecture Presentation:</strong>
+      <a href="slides/Lecture%202%20-%20Budgeting%20for%20a%20Marketing%20Plan%20and%20Breakeven.pptx" target="_blank">Lecture 2 Slides (PPTX)</a>
     </div>
+    <span class="meta-tag">Cost-Volume-Profit (CVP)</span>
   </div>
 
   <div class="applet-card">
-    <h3 style="margin: 0 0 8px 0; color: #15803d;">Interactive Break-Even Applet</h3>
-    <p style="margin-bottom: 12px;">Experiment with variable costs, fixed costs, and selling prices in real time using this interactive tool:</p>
-    <a href="https://jcaballe1.github.io/school-applets/Finance/Breakeven%20applet.html" target="_blank" style="display: inline-block; background: #16a34a; color: white; padding: 8px 16px; border-radius: 6px; text-decoration: none; font-weight: bold;">Launch Break-Even Calculator &rarr;</a>
+    <div class="applet-card-content">
+      <h4>Interactive CVP Applet</h4>
+      <p>Simulate changes in fixed costs, unit variable costs, and selling price in real time.</p>
+    </div>
+    <a href="https://jcaballe1.github.io/school-applets/Finance/Breakeven%20applet.html" target="_blank" rel="noopener" class="applet-btn">Open Break-Even Applet &rarr;</a>
   </div>
 
   <h1>Lecture 2: Budgeting &amp; Break-Even Analysis</h1>
-  <p style="font-size: 1.15em; font-style: italic;">Self-Study Tutorial: Cost-Volume-Profit (CVP) analysis for market expansion.</p>
+  <p style="font-size: 1.15em; color: #555;">Cost-Volume-Profit (CVP) Analysis for Market Expansion Decisions</p>
 
-  <h2>Part 1: The Logic of Breaking Even (Self-Study Tutorial)</h2>
-  <p>The idea of "breaking even" is to find the point where your profit is exactly zero. At this point, the money you've earned from sales exactly covers all your costs (both fixed and variable).</p>
-  <p>Let's think it through step-by-step:</p>
-  <ul>
-    <li>Every time you sell one product, you earn the <strong>Selling Price</strong>.</li>
-    <li>However, to make and sell that <em>one</em> product, you had to spend money on its <strong>Variable Costs</strong> (materials, shipping, commission, etc.).</li>
-    <li>The money left over from that single sale is the amount you can use to start paying off your big pile of <strong>Total Fixed Costs</strong> (the initial marketing investment).</li>
-  </ul>
-  <p>So, the key question is: <strong>"How many products do we need to sell to generate enough 'leftover money' to pay off our entire pile of fixed costs?"</strong></p>
-
-  <hr style="border: 0; border-top: 1px solid #eee; margin: 25px 0;">
-
-  <div class="example-box">
-    <h3>Step-by-Step Example: "Dutch Bike Makers BV" enters Germany</h3>
-    <p>Let's apply this logic to our case company.</p>
+  <!-- Section 1 -->
+  <h2>1. Principles of Break-Even Analysis</h2>
+  <div class="concept-card">
+    <p>The <strong>break-even point (BEP)</strong> is the sales volume at which total revenues exactly equal total costs (both fixed and variable), resulting in zero operating profit.</p>
+    
+    <p>The core logic rests on how revenue per unit is distributed:</p>
     <ul>
-      <li>The <strong>Total Fixed Costs</strong> for the German marketing plan are <strong>€12,000</strong>.</li>
-      <li>The <strong>Selling Price</strong> of one bike in Germany is <strong>€800</strong>.</li>
-      <li>The <strong>Variable Cost</strong> to produce and deliver one bike is <strong>€600</strong>.</li>
+      <li><strong>Unit Selling Price (P):</strong> Total gross inflow collected from selling one unit.</li>
+      <li><strong>Unit Variable Cost (VC):</strong> Direct costs incurred for each unit produced and sold (materials, shipping, direct labour).</li>
+      <li><strong>Unit Contribution Margin (CM):</strong> The remaining portion of unit revenue after covering variable costs ($P - VC$), which contributes toward covering fixed costs.</li>
+      <li><strong>Total Fixed Costs (FC):</strong> Overhead and operational expenditures (such as marketing campaigns, facilities, and administration) that do not vary with output volume in the short term.</li>
     </ul>
 
-    <p style="margin-top: 15px;"><strong>1. First, calculate the contribution ("money left over") per bike:</strong></p>
-    <div class="formula-box">Contribution per bike = Selling Price (€800) - Variable Cost per bike (€600) = €200</div>
-    <p><em>This means every single bike sold gives the company €200 that can be used to pay down the initial €12,000 investment.</em></p>
-
-    <p style="margin-top: 15px;"><strong>2. Now, calculate the Break-Even Point:</strong></p>
-    <div class="formula-box">Break-Even Point = Total Fixed Costs (€12,000) / Contribution per bike (€200) = 60 bikes</div>
-    <p><strong>Conclusion:</strong> Dutch Bike Makers BV must sell <strong>60 bikes</strong> in Germany just to cover its initial costs. Any sales after the 60th bike will start generating actual profit.</p>
+    <p style="margin-top: 14px;"><strong>Break-Even Objective:</strong> Determine the unit sales volume required for aggregate contribution margin to fully offset total fixed costs.</p>
   </div>
 
-  <hr style="border: 0; border-top: 1px solid #eee; margin: 25px 0;">
+  <!-- Worked Example -->
+  <h2>2. Worked Example: German Market Entry</h2>
+  <div class="concept-card">
+    <p>Consider the market entry scenario for <strong>Dutch Bike Makers B.V.</strong> into Germany:</p>
+    
+    <div class="param-grid">
+      <div class="param-box">
+        <div class="param-label">Marketing Budget (Fixed Costs)</div>
+        <div class="param-value">&euro;12,000</div>
+      </div>
+      <div class="param-box">
+        <div class="param-label">Selling Price per Bike</div>
+        <div class="param-value">&euro;800</div>
+      </div>
+      <div class="param-box">
+        <div class="param-label">Variable Cost per Bike</div>
+        <div class="param-value">&euro;600</div>
+      </div>
+    </div>
 
-  <div class="card">
-    <h2>Part 2: Your Turn – The Spanish Expansion</h2>
-    <p>Now, apply this logic to a new scenario. The management of "Dutch Bike Makers BV" is also considering expanding to Spain. The financial estimates are different:</p>
-    <ul>
-      <li><strong>Total Fixed Costs</strong> for the Spanish marketing plan = <strong>€18,000</strong></li>
-      <li><strong>Selling Price</strong> per bike in Spain = <strong>€750</strong></li>
-      <li><strong>Variable Cost</strong> per bike for Spain = <strong>€550</strong></li>
-    </ul>
+    <div class="formula-card">
+      <div class="formula-title">Step 1: Compute Unit Contribution Margin</div>
+      <div class="formula-expression">Contribution Margin = Selling Price (&euro;800) &minus; Unit Variable Cost (&euro;600) = &euro;200 per unit</div>
+      <p style="font-size: 0.85em; color: #555; margin: 4px 0 0 0;">Each bike sold generates a &euro;200 margin contribution toward fixed overhead.</p>
+    </div>
 
-    <h3 style="margin-top: 20px;">Your Tasks:</h3>
+    <div class="formula-card">
+      <div class="formula-title">Step 2: Calculate Break-Even Volume in Units</div>
+      <div class="formula-expression">Break-Even Volume = Total Fixed Costs (&euro;12,000) &divide; Unit Contribution Margin (&euro;200) = 60 bikes</div>
+      <p style="font-size: 0.85em; color: #555; margin: 4px 0 0 0;">Dutch Bike Makers B.V. must sell exactly 60 bikes in Germany to cover total campaign and production expenditures. Subsequent sales generate net operating income.</p>
+    </div>
+  </div>
+
+  <!-- Exercise -->
+  <h2>3. Case Exercise: Spanish Market Expansion</h2>
+  <div class="exercise-card">
+    <span class="task-badge">Application Case</span>
+    <h3>Evaluating the Proposed Expansion</h3>
+    <p>Management is evaluating a second expansion project into Spain with the following projected parameters:</p>
+
+    <div class="param-grid">
+      <div class="param-box" style="background: #ffffff;">
+        <div class="param-label">Total Fixed Marketing Budget</div>
+        <div class="param-value">&euro;18,000</div>
+      </div>
+      <div class="param-box" style="background: #ffffff;">
+        <div class="param-label">Selling Price per Bike</div>
+        <div class="param-value">&euro;750</div>
+      </div>
+      <div class="param-box" style="background: #ffffff;">
+        <div class="param-label">Variable Cost per Bike</div>
+        <div class="param-value">&euro;550</div>
+      </div>
+    </div>
+
+    <h3 style="margin-top: 18px;">Required Deliverables:</h3>
     <ol type="A" style="padding-left: 20px; line-height: 1.8;">
-      <li><strong>Calculate the "Money Left Over" (Contribution Margin):</strong><br>How much money is left over from each bike sold in Spain? Show your calculation.</li>
-      <li><strong>Calculate the Break-Even Point:</strong><br>How many bikes must the company sell in Spain to break even? Show your calculation.</li>
-      <li><strong>Analysis and Advice (The Most Important Part!):</strong><br>The marketing department has done some research and believes they can realistically sell <strong>80 bikes</strong> in Spain in the first year.<br>Based on your break-even calculation, would you advise the company to proceed with the Spanish expansion? Explain your reasoning in 2-3 sentences.</li>
+      <li style="margin-bottom: 10px;">
+        <strong>Unit Contribution Margin:</strong><br>
+        Calculate the contribution margin generated per bike sold in Spain. Include the formula and substitution.
+      </li>
+      <li style="margin-bottom: 10px;">
+        <strong>Break-Even Volume:</strong><br>
+        Calculate the minimum number of units required to break even on the Spanish expansion campaign. Include the calculation.
+      </li>
+      <li>
+        <strong>Feasibility Assessment &amp; Managerial Recommendation:</strong><br>
+        Market research estimates initial first-year sales in Spain at <strong>80 bikes</strong>.<br>
+        Based on your break-even calculation and margin of safety, would you recommend approving this expansion? Justify your decision in 2&ndash;3 sentences.
+      </li>
     </ol>
   </div>
 
-  <hr style="border: 0; border-top: 1px solid #eee; margin: 25px 0;">
-  <h3>Further Reading:</h3>
-  <p>For a more detailed explanation of these concepts, please refer to your textbook, <strong>Chapter 9: Cost-volume-profit analysis</strong>.</p>
+  <hr style="border: 0; border-top: 1px solid #e1e4e8; margin: 28px 0;">
+  <h3>Textbook Reference</h3>
+  <p>For additional theoretical background and advanced multi-product break-even calculations, consult <strong>Chapter 9: Cost-Volume-Profit Analysis</strong>.</p>
 </div>
 </body>
 </html>

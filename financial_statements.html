@@ -26,6 +26,9 @@
       text-decoration: none;
       font-weight: bold;
     }
+    .nav-bar a:hover {
+      text-decoration: underline;
+    }
     h1 {
       font-size: 2.2em;
       border-bottom: 3px solid #005a9c;
@@ -34,152 +37,299 @@
       margin-top: 10px;
     }
     h2 {
-      font-size: 1.6em;
+      font-size: 1.5em;
       color: #005a9c;
-      margin-top: 30px;
+      margin-top: 32px;
+      margin-bottom: 12px;
     }
     h3 {
-      font-size: 1.3em;
+      font-size: 1.2em;
       color: #004a99;
+      margin-top: 0;
     }
     .resource-banner {
-      background: #e6f7ff;
-      border: 1px solid #b3e0ff;
-      border-left: 5px solid #007bff;
-      padding: 15px 20px;
+      background: #f0f4f8;
+      border: 1px solid #d0d7de;
+      border-left: 5px solid #005a9c;
+      padding: 14px 18px;
       border-radius: 6px;
       margin: 20px 0;
       display: flex;
       flex-wrap: wrap;
       gap: 15px;
       align-items: center;
+      justify-content: space-between;
     }
     .resource-banner a {
       color: #005a9c;
-      font-weight: bold;
+      font-weight: 600;
       text-decoration: none;
     }
     .resource-banner a:hover {
       text-decoration: underline;
     }
+    .meta-tag {
+      font-size: 0.85rem;
+      color: #555;
+      background: #e1e8ed;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .company-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+      margin: 16px 0 24px 0;
+    }
+    .company-card {
+      background: #ffffff;
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .company-card h4 {
+      margin: 0 0 6px 0;
+      font-size: 1.1em;
+      color: #004a99;
+    }
+    .company-type {
+      display: inline-block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 700;
+      color: #005a9c;
+      background: #e6f7ff;
+      border: 1px solid #b3e0ff;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+    .company-card p {
+      font-size: 0.95em;
+      color: #444;
+      margin: 0 0 12px 0;
+    }
+    .company-card a {
+      font-size: 0.9em;
+      color: #005a9c;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .company-card a:hover {
+      text-decoration: underline;
+    }
+    .task-card {
+      background: #ffffff;
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 18px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .task-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #ffffff;
+      background: #005a9c;
+      padding: 3px 9px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
     table {
       width: 100%;
       border-collapse: collapse;
-      margin: 20px 0;
+      margin: 16px 0;
+      font-size: 0.95em;
     }
     th, td {
-      border: 1px solid #ddd;
-      padding: 10px;
+      border: 1px solid #d0d7de;
+      padding: 10px 12px;
       text-align: left;
     }
     th {
-      background-color: #f2f2f2;
+      background-color: #f6f8fa;
       color: #004a99;
+      font-weight: 600;
     }
-    .card {
-      background: #f9f9f9;
-      border: 1px solid #ddd;
-      border-radius: 8px;
-      padding: 20px;
-      margin: 20px 0;
+    .formula-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+      margin: 14px 0;
     }
-    .formula-box {
+    .formula-card {
+      background: #f8fafc;
+      border: 1px solid #d0d7de;
+      border-left: 4px solid #005a9c;
+      padding: 12px 16px;
+      border-radius: 6px;
+    }
+    .formula-title {
+      font-weight: 700;
+      font-size: 0.95em;
+      color: #004a99;
+      margin-bottom: 6px;
+    }
+    .formula-expression {
+      font-family: 'Courier New', Courier, monospace;
+      font-weight: bold;
+      color: #222;
+      font-size: 1em;
       background: #ececec;
-      border: 1px dashed #aaa;
-      padding: 10px 15px;
-      border-radius: 5px;
-      font-family: monospace;
-      font-size: 1.05em;
-      margin: 8px 0;
+      padding: 6px 10px;
+      border-radius: 4px;
+      display: inline-block;
+      margin: 4px 0;
+    }
+    .callout-note {
+      background: #fff9e6;
+      border: 1px solid #ffecb3;
+      border-left: 4px solid #f59e0b;
+      padding: 12px 16px;
+      border-radius: 6px;
+      font-size: 0.95em;
+      margin: 16px 0;
     }
   </style>
 </head>
 <body>
 <div class="container">
   <div class="nav-bar">
-    <a href="index.html">← Back to Course Overview</a>
+    <a href="index.html">&larr; Back to Course Overview</a>
   </div>
 
   <div class="resource-banner">
     <div>
-      <strong>Lecture Materials &amp; Presentation:</strong>
-      <a href="slides/Lecture%201%20-%20Financial%20Statements%20and%20Ratios.pdf" target="_blank">Lecture 1 Slides (PDF)</a> |
-      <a href="slides/Lecture%201%20-%20Financial%20Statements%20and%20Ratios.pptx" target="_blank">Lecture 1 Slides (PPTX)</a>
+      <strong>Lecture Materials:</strong>
+      <a href="slides/Lecture%201%20-%20Financial%20Statements%20and%20Ratios.pdf" target="_blank">Lecture Slides (PDF)</a> |
+      <a href="slides/Lecture%201%20-%20Financial%20Statements%20and%20Ratios.pptx" target="_blank">Lecture Slides (PPTX)</a>
+    </div>
+    <span class="meta-tag">Estimated time: 45 min</span>
+  </div>
+
+  <h1>Lecture 1: Financial Statements and Ratio Analysis</h1>
+  <p style="font-size: 1.15em; color: #555;">Comparative Case Study: Ahold Delhaize N.V. vs. Just Eat Takeaway.com N.V.</p>
+
+  <h2>Overview</h2>
+  <p>In this activity, you will analyze and compare the published financial reports of two Dutch-listed companies operating under fundamentally different business models:</p>
+
+  <div class="company-grid">
+    <div class="company-card">
+      <span class="company-type">Food Retail &amp; Supermarkets</span>
+      <h4>Koninklijke Ahold Delhaize N.V.</h4>
+      <p>A multi-brand retail grocery group (Albert Heijn, Bol, Delhaize, Food Lion) operating high-volume physical supermarkets and integrated supply chains.</p>
+      <a href="https://www.aholddelhaize.com/investors/" target="_blank" rel="noopener">Visit Ahold Delhaize Investor Relations &rarr;</a>
+    </div>
+
+    <div class="company-card">
+      <span class="company-type">Online Food Delivery Platform</span>
+      <h4>Just Eat Takeaway.com N.V.</h4>
+      <p>A digital marketplace platform (Thuisbezorgd.nl, Just Eat, Lieferando) connecting partner restaurants and consumers with minimal physical asset ownership.</p>
+      <a href="https://www.justeattakeaway.com/investors/" target="_blank" rel="noopener">Visit Just Eat Takeaway Investor Relations &rarr;</a>
     </div>
   </div>
 
-  <h1>Lecture 1: Financial Statements and Ratios</h1>
-  <p style="font-size: 1.15em; font-style: italic;">Hands-on Analysis &amp; Comparison: Ahold Delhaize NV vs. Just Eat Takeaway.com NV</p>
+  <p>These contrasting business models provide a practical context to examine operational margins, asset requirements, and short-term liquidity profiles.</p>
 
-  <h2>Objective</h2>
-  <p>In this voluntary assignment, you will act as a <strong>junior financial analyst</strong>. Your task is to find, analyze, and compare the most recent annual reports of two well-known Dutch-based companies. This will help you practice reading financial statements and interpreting key ratios to assess a company's financial health.</p>
-  <h3>The Companies:</h3>
-  <ul>
-    <li><strong>Ahold Delhaize NV:</strong> The owner of Albert Heijn, Bol.com, and many other retail brands. A traditional, high-volume business with thousands of physical stores.</li>
-    <li><strong>Just Eat Takeaway.com NV:</strong> The owner of Thuisbezorgd.nl. A modern, high-growth technology platform connecting restaurants and consumers.</li>
-  </ul>
-  <p>These two companies represent very different business models, which makes comparing them financially very interesting.</p>
-  <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
-  <h2>Instructions: How to Find the Data</h2>
+  <hr style="border: 0; border-top: 1px solid #e1e4e8; margin: 28px 0;">
+
+  <h2>Data Collection Guidelines</h2>
   <ol>
-    <li>Go to the corporate website for each company (search for "Ahold Delhaize Investor Relations" and "Just Eat Takeaway Investor Relations").</li>
-    <li>In the "Investors" or "Reports &amp; Publications" section, find the most recent <strong>Annual Report</strong> (Jaarverslag).</li>
-    <li>Open the PDF and navigate to the <strong>"Consolidated Financial Statements"</strong>. You will need two specific reports: <ul>
-        <li>The "Consolidated Income Statement" (Winst- en verliesrekening).</li>
-        <li>The "Consolidated Balance Sheet" (Balans).</li>
+    <li>Access the Investor Relations website for each company using the links above.</li>
+    <li>Download the latest published <strong>Annual Report</strong> (Jaarverslag) in PDF format.</li>
+    <li>Navigate to the <strong>Consolidated Financial Statements</strong> section. Locate the two relevant statements:
+      <ul>
+        <li><strong>Consolidated Income Statement / Statement of Profit or Loss</strong> (Winst- en verliesrekening)</li>
+        <li><strong>Consolidated Balance Sheet / Statement of Financial Position</strong> (Balans)</li>
       </ul>
     </li>
-    <li><em>Tip: Use values in millions of Euros. Use the Ctrl+F search function in the PDF to find terms like "revenue," "operating income," "current assets," and "current liabilities."</em></li>
   </ol>
-  <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
-  <h2>Your Tasks</h2>
-  <div class="card">
-    <h3>Task 1: Data Extraction</h3>
-    <p>Find the following figures from the most recent annual report for <strong>both</strong> companies and fill them into a table like the one below.</p>
+
+  <div class="callout-note">
+    <strong>Practical tip:</strong> Ensure all reported numbers are recorded in <strong>millions of Euros (&euro;)</strong> to maintain consistency. When searching inside annual report PDFs, search keywords such as <em>"Revenue"</em>, <em>"Operating income"</em> (or <em>"Operating profit/loss"</em>), <em>"Total current assets"</em>, and <em>"Total current liabilities"</em>.
+  </div>
+
+  <hr style="border: 0; border-top: 1px solid #e1e4e8; margin: 28px 0;">
+
+  <h2>Case Tasks</h2>
+
+  <!-- Step 1 -->
+  <div class="task-card">
+    <span class="task-badge">Task 1</span>
+    <h3>Data Extraction</h3>
+    <p>Locate the primary figures from each company's most recent Consolidated Financial Statements and populate the comparison table below:</p>
     <table>
       <thead>
         <tr>
-          <th>Financial Item</th>
-          <th>Ahold Delhaize (€ millions)</th>
-          <th>Just Eat Takeaway.com (€ millions)</th>
+          <th>Financial Statement Item</th>
+          <th>Ahold Delhaize (&euro; millions)</th>
+          <th>Just Eat Takeaway.com (&euro; millions)</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>Revenue (or Sales)</td>
+          <td><strong>Revenue</strong> (or Sales / Net Sales)</td>
           <td>&nbsp;</td>
           <td>&nbsp;</td>
         </tr>
         <tr>
-          <td>Operating Income (or Operating Profit/Loss)</td>
+          <td><strong>Operating Profit / Loss</strong> (Operating Income)</td>
           <td>&nbsp;</td>
           <td>&nbsp;</td>
         </tr>
         <tr>
-          <td>Total Current Assets</td>
+          <td><strong>Total Current Assets</strong></td>
           <td>&nbsp;</td>
           <td>&nbsp;</td>
         </tr>
         <tr>
-          <td>Total Current Liabilities</td>
+          <td><strong>Total Current Liabilities</strong></td>
           <td>&nbsp;</td>
           <td>&nbsp;</td>
         </tr>
       </tbody>
     </table>
-    <h3>Task 2: Ratio Calculation</h3>
-    <p>Using the data you collected in Task 1, calculate the following two ratios for both companies. <strong>Show your calculations.</strong></p>
-    <div class="formula-box">Operating Profit Margin = (Operating Profit / Revenue) × 100%</div>
-    <div class="formula-box">Current Ratio = Total Current Assets / Total Current Liabilities</div>
-    <h3 style="margin-top: 20px;">Task 3: Analysis and Interpretation</h3>
-    <p>Answer the following questions in a few sentences each. This is the most important part!</p>
-    <ol type="a">
-      <li><strong>Profitability:</strong> Compare the Operating Profit Margins. Which company is more profitable? Why do you think their profitability is so different, considering their business models (selling groceries vs. delivering food)?</li>
-      <li><strong>Liquidity:</strong> Compare the Current Ratios. Which company is in a stronger position to pay its short-term debts? Why might a supermarket chain (with lots of physical inventory) have a different Current Ratio than a tech platform?</li>
+  </div>
+
+  <!-- Step 2 -->
+  <div class="task-card">
+    <span class="task-badge">Task 2</span>
+    <h3>Ratio Calculation</h3>
+    <p>Using your extracted figures from Task 1, compute the following two financial ratios for both businesses. Write out the explicit substitution for each calculation:</p>
+    
+    <div class="formula-grid">
+      <div class="formula-card">
+        <div class="formula-title">Operating Profit Margin (%)</div>
+        <div class="formula-expression">(Operating Profit &divide; Revenue) &times; 100%</div>
+        <p style="font-size: 0.85em; color: #555; margin: 6px 0 0 0;">Measures the percentage of each revenue euro remaining after operating costs.</p>
+      </div>
+
+      <div class="formula-card">
+        <div class="formula-title">Current Ratio (Ratio)</div>
+        <div class="formula-expression">Total Current Assets &divide; Total Current Liabilities</div>
+        <p style="font-size: 0.85em; color: #555; margin: 6px 0 0 0;">Assesses the company's ability to cover short-term liabilities with short-term assets.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Step 3 -->
+  <div class="task-card">
+    <span class="task-badge">Task 3</span>
+    <h3>Comparative Interpretation</h3>
+    <p>Write a brief comparative analysis (2&ndash;4 sentences per question) addressing the following:</p>
+    <ol type="a" style="padding-left: 20px;">
+      <li style="margin-bottom: 12px;">
+        <strong>Profitability Comparison:</strong> Compare the Operating Profit Margins of both companies. Which company achieves higher operational profitability? How do differences in their business models (brick-and-mortar grocery retail vs. digital intermediary platform) account for these margins?
+      </li>
+      <li>
+        <strong>Liquidity Profile:</strong> Compare the Current Ratios of both companies. Which company exhibits a stronger short-term liquidity buffer? Why might a high-inventory supermarket chain carry a different liquidity structure compared to a technology platform?
+      </li>
     </ol>
   </div>
-  <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
-  <p><em>This assignment is designed to be completed in about 30-60 minutes.</em></p>
 </div>
 </body>
 </html>
